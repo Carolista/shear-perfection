@@ -1,0 +1,44 @@
+[
+	{
+		"id": 1,
+		"name": "Anjali K.",
+		"location": "The Grove",
+		"numberOfStars": 5,
+		"quote": "I absolutely love this salon! I have naturally wavy, coarse Indian hair, and finding someone who can really handle my thickness and do a flattering cut has always been a struggle. My stylist, Anitha, gave me the most amazing new look! The vibes here are immaculate and everyone is genuinely friendly. This is my new permanent spot!"
+	},
+	{
+		"id": 2,
+		"name": "Marcus D.",
+		"location": "Central West End",
+		"numberOfStars": 5,
+		"quote": "Finally, a place in St. Louis that gets it. I have a fade with tight curls on top, and I'm particular about my edges. Danny hooked me up with a perfect, crisp cut that held its shape for weeks. He's an artist. Plus, the atmosphere is chill—not stuffy at all. They really cater to all hair types, which is hard to find. I tell all my friends to go here."
+	},
+	{
+		"id": 3,
+		"name": "Sofia R.",
+		"location": "Tower Grove South",
+		"numberOfStars": 5,
+		"quote": "Kaylee is a color genius! I came in wanting a vibrant, fire-engine red that wouldn't completely fry my hair, and she delivered. The consultation was thorough, and she talked me through the maintenance plan. I also had a quick eyebrow wax with Bridget, and it was painless and flawless. Shear Perfection is the only place I trust with bold color in the city."
+	},
+	{
+		"id": 4,
+		"name": "Chris L.",
+		"location": "Shaw Neighborhood",
+		"numberOfStars": 5,
+		"quote": "My stylist, Joe, is the best! As a guy with medium-length, straight hair, I just want a clean, classic haircut that looks professional for work but still has style. He consistently gives me a great cut, and I appreciate that they offer late evening appointments. Highly recommend him for any men's cut, especially if you like a well-groomed look."
+	},
+	{
+		"id": 5,
+		"name": "Aaliyah N.",
+		"location": "Midtown",
+		"numberOfStars": 5,
+		"quote": "Whitney is a loc whisperer! After moving to St. Louis, I was nervous about finding someone to handle my loc maintenance and retwist. She was so gentle, efficient, and my locs have never looked smoother or felt healthier. It's clear she has a deep understanding of natural and protective styles, and it's a huge relief to have found a truly knowledgeable and inclusive salon."
+	},
+	{
+		"id": 6,
+		"name": "Luke M.",
+		"location": "University City",
+		"numberOfStars": 5,
+		"quote": "I walked into Shear Perfection with a slightly grown-out cut and walked out looking brand new. Tomas gave me a great layered cut that brought back the bounce to my wavy hair. He has an eye for detail and really listened to what I wanted. I appreciate that the whole team is so friendly and welcoming; it truly feels like a community hub."
+	}
+]

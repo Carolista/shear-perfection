@@ -1,0 +1,86 @@
+[
+	{
+		"name": "Custom Cut & Style (All Lengths)",
+		"detail": "A tailored cut for all hair textures, including curly, coily, and straight hair.",
+		"price_range": "$70 - $110",
+		"category_id": "haircuts"
+	},
+	{
+		"name": "Curls & Textured Hair Cut",
+		"detail": "Specialized dry cutting and shaping techniques for maximum curl definition and health.",
+		"price_range": "$85 - $135",
+		"category_id": "haircuts"
+	},
+	{
+		"name": "Barbered & Short Hair Style",
+		"detail": "Precision fades, clean necklines, and short, structured looks.",
+		"price_range": "$45 - $65",
+		"category_id": "haircuts"
+	},
+	{
+		"name": "Shampoo & Blowout",
+		"detail": "Includes a relaxing scalp massage, wash, and style for a smooth or voluminous finish.",
+		"price_range": "$50 - $75",
+		"category_id": "haircuts"
+	},
+	{
+		"name": "Single Process Root Retouch",
+		"detail": "Color applied only to new growth (less than 1 inch).",
+		"price_range": "Starts at $95",
+		"category_id": "color"
+	},
+	{
+		"name": "Full Dimensional Color / Highlights",
+		"detail": "Foil work for high-impact lift or multi-tonal dimensional color throughout the whole head.",
+		"price_range": "Starts at $180",
+		"category_id": "color"
+	},
+	{
+		"name": "Balayage & Lived-In Color",
+		"detail": "Hand-painted technique for a soft, natural, low-maintenance blend.",
+		"price_range": "Starts at $220",
+		"category_id": "color"
+	},
+	{
+		"name": "Vivids & Creative Color",
+		"detail": "Custom formulation for fashion colors (pinks, blues, purples, etc.). Requires consultation.",
+		"price_range": "Priced Upon Consultation",
+		"category_id": "color"
+	},
+	{
+		"name": "Gloss / Toner Add-On",
+		"detail": "Refreshes color or adds shine. Must be booked with another service.",
+		"price_range": "$30",
+		"category_id": "color"
+	},
+	{
+		"name": "Loc Maintenance & Retwist",
+		"detail": "Cleansing, conditioning, and palm-roll or interlock method for new growth.",
+		"price_range": "Starts at $110",
+		"category_id": "locs"
+	},
+	{
+		"name": "Loc Styling (Updos, Barrels)",
+		"detail": "Creative styling and design for maintained locs.",
+		"price_range": "Add $35+",
+		"category_id": "locs"
+	},
+	{
+		"name": "Eyebrow Shaping",
+		"detail": "Precision waxing to define and shape the brow.",
+		"price_range": "$25",
+		"category_id": "waxing"
+	},
+	{
+		"name": "Lip or Chin Wax",
+		"detail": "Quick and effective hair removal for a single area.",
+		"price_range": "$15",
+		"category_id": "waxing"
+	},
+	{
+		"name": "Full Face Wax",
+		"detail": "Includes cheeks, lip, chin, and brows.",
+		"price_range": "$60",
+		"category_id": "waxing"
+	}
+]

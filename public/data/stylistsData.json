@@ -1,8 +1,8 @@
 [
     {
-        "id": 2549,
+        "id": 1,
         "name": "Susannah",
-        "image": "susannah.jpg",
+        "image": "Susannah.jpg",
         "experience": 7,
         "clientele": ["adults", "children"],
         "specialties": ["ombre", "balayage", "updos"],
@@ -12,9 +12,9 @@
         "loves": "dogs and dancing"
     },
     {
-        "id": 1853,
+        "id": 2,
         "name": "Tomas",
-        "image": "tomas.jpg",
+        "image": "Tomas.jpg",
         "experience": 5,
         "clientele": ["adults", "children"],
         "specialties": ["pixies", "fades"],
@@ -24,9 +24,9 @@
         "loves": "running and really good coffee"
     },
     {
-        "id": 4490,
+        "id": 3,
         "name": "Whitney",
-        "image": "whitney.jpg",
+        "image": "Whitney.jpg",
         "experience": 4,
         "clientele": ["adults", "children"],
         "specialties": ["locs", "braids", "curls", "fades"],
@@ -36,9 +36,9 @@
         "loves": "listening to podcasts and sketching"
     },
     {
-        "id": 1002,
+        "id": 4,
         "name": "Tariq",
-        "image": "tariq.jpg",
+        "image": "Tariq.jpg",
         "experience": 6,
         "clientele": ["adults"],
         "specialties": ["men's cuts"],
@@ -48,9 +48,9 @@
         "loves": "playing bass with a local jazz quartet"
     },
     {
-        "id": 8665,
+        "id": 5,
         "name": "Bridget",
-        "image": "bridget.jpg",
+        "image": "Bridget.jpg",
         "experience": 2,
         "clientele": ["adults", "children"],
         "specialties": ["electric color", "trendy cuts"],
@@ -60,9 +60,9 @@
         "loves": "hot chocolate and good books"
     },
     {
-        "id": 7592,
+        "id": 6,
         "name": "Joe",
-        "image": "joe.jpg",
+        "image": "Joe.jpg",
         "experience": 8,
         "clientele": ["adults", "children"],
         "specialties": ["all types"],
@@ -72,9 +72,9 @@
         "loves": "biking and craft beer"
     },
     {
-        "id": 6394,
+        "id": 7,
         "name": "Kaylee",
-        "image": "kaylee.jpg",
+        "image": "Kaylee.jpg",
         "experience": 3,
         "clientele": ["adults", "children"],
         "specialties": ["kids' cuts", "bold color"],
@@ -84,9 +84,9 @@
         "loves": "riding horses and writing poetry"
     },
     {
-        "id": 1029,
+        "id": 8,
         "name": "Danny",
-        "image": "danny.jpg",
+        "image": "Danny.jpg",
         "experience": 7,
         "clientele": ["adults"],
         "specialties": ["edgy looks"],
@@ -96,9 +96,9 @@
         "loves": "DJing and graphic design"
     },
     {
-        "id": 7365,
+        "id": 9,
         "name": "Anitha",
-        "image": "anitha.jpg",
+        "image": "Anitha.jpg",
         "experience": 4,
         "clientele": ["adults"],
         "specialties": ["women's cuts", "prom", "weddings"],

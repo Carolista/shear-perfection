@@ -1,0 +1,22 @@
+[
+	{
+		"id": "haircuts",
+		"title": "Precision Haircuts & Styling",
+		"description": "All cuts include a personalized consultation, invigorating wash, and professional blow-dry style. Pricing varies by stylist level."
+	},
+	{
+		"id": "color",
+		"title": "Custom Color & Transformations",
+		"description": "A consultation is required for all new color clients. Prices are estimates and based on hair length, density, and product usage."
+	},
+	{
+		"id": "locs",
+		"title": "Natural Hair & Loc Care",
+		"description": "Specialized services dedicated to the health and maintenance of locs and natural textures."
+	},
+	{
+		"id": "waxing",
+		"title": "Facial Waxing",
+		"description": "Gentle hair removal for a smooth, refined look."
+	}
+]
