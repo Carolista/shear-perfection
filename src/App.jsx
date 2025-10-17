@@ -1,7 +1,9 @@
-import './App.css';
+import HomePage from './components/HomePage';
 
 function App() {
-	return <>Shear Perfection</>;
+	return (
+        <HomePage />
+    );
 }
 
 export default App;
