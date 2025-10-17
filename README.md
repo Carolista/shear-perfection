@@ -1,2 +1,5 @@
-# shear-perfection
-An updated version of a simple app representing one page of a website for a fictitious hair salon, Shear Perfection. The original version of this app was created several years ago as a practice exercise on refs and portals for students at LaunchCode; this project uses Vite and React 19+ with JavaScript.
+# Shear Perfection
+
+This is a single mock page of a nonexistent website for a fictitious hair salon, Shear Perfection, created for educational purposes!
+
+> NOTE: I have an older version of this project that used the now-deprecated `create-react-app`; this new ReactJS project is built with Vite.
